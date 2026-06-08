@@ -39,5 +39,5 @@ Thumbs.db
 # TypeScript (caso seja adicionado futuramente)
 *.tsbuildinfo
 
-# aider
+# Aider (histórico e arquivos locais)
 .aider*
