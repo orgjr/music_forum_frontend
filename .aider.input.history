@@ -1,0 +1,57 @@
+
+# 2026-06-08 13:17:40.982120
++verifique a resposta em AccountCreation.jsx que não está renderizando mensagens de sucesso e erro.
+
+# 2026-06-08 13:27:55.098096
++/files
+
+# 2026-06-08 13:28:00.880813
++ls
+
+# 2026-06-08 13:40:52.613096
++/help
+
+# 2026-06-08 13:41:15.317535
++/ls
+
+# 2026-06-08 14:27:40.562552
++/add ./
+
+# 2026-06-08 14:28:02.091747
++/ls
+
+# 2026-06-08 14:28:06.667223
++/add 
+
+# 2026-06-08 14:28:08.730646
++/ls
+
+# 2026-06-08 14:39:20.206461
++/add AccountCreation.jsx
+
+# 2026-06-08 14:39:59.406990
++/add ./pages/AccountCreation.jsx
+
+# 2026-06-08 14:40:10.558867
++/add ./src/pages/AccountCreation.jsx
+
+# 2026-06-08 14:40:35.134899
++/add ./src/hooks/useRegistry.js
+
+# 2026-06-08 14:40:48.766408
++/add ./src/authService.js
+
+# 2026-06-08 14:40:57.710836
++/add ./src/services/authService.js
+
+# 2026-06-08 14:41:00.071339
++/ls
+
+# 2026-06-08 14:41:29.111184
++verifique a resposta em AccountCreation.jsx que não está renderizando mensagens de sucesso e erro.
+
+# 2026-06-08 14:46:00.576839
++/ls
+
+# 2026-06-08 14:46:29.816275
++as mensages continuam não aparecendo

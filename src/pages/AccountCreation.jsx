@@ -20,7 +20,8 @@ export function AccountCreation() {
         accountData.repassword,
       );
     } catch (err) {
-      console.error("Erro na submissão:", err);
+      console.log((await createAccount.error) || 'sal');
+      console.error('Erro na submissão:', err);
     }
   }
 
@@ -87,17 +88,17 @@ export function AccountCreation() {
             </button>
           </form>
 
-          {createAccount.error && (
+          {createAccount.error ? (
             <div className="rounded bg-red-100 p-3 text-red-700">
               {createAccount.error}
             </div>
-          )}
+          ) : null}
 
-          {createAccount.message && (
+          {createAccount.message ? (
             <div className="rounded bg-green-100 p-3 text-green-700">
               {createAccount.message}
             </div>
-          )}
+          ) : null}
         </div>
       </ContentSection>
     </div>
