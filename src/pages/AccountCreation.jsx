@@ -13,11 +13,15 @@ export function AccountCreation() {
   async function handleSubmit(e) {
     e.preventDefault();
 
-    await createAccount.registry(
-      accountData.email,
-      accountData.password,
-      accountData.repassword,
-    );
+    try {
+      await createAccount.registry(
+        accountData.email,
+        accountData.password,
+        accountData.repassword,
+      );
+    } catch (err) {
+      console.error("Erro na submissão:", err);
+    }
   }
 
   return (

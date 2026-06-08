@@ -13,9 +13,15 @@ export function useRegistry() {
     const response = await createAccount(email, password, repassword);
 
     if (!response.ok) {
-      const data = await response.json();
+      let errorMessage = 'Ocorreu um erro ao criar a conta.';
+      try {
+        const data = await response.json();
+        errorMessage = data.detail || data.message || JSON.stringify(data);
+      } catch (e) {
+        errorMessage = `Erro ${response.status}: ${response.statusText}`;
+      }
 
-      setError(data.detail || JSON.stringify(data));
+      setError(errorMessage);
       setResponseStatus(response.status);
       return;
     }
